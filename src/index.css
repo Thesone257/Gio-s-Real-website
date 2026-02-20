@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #d4af35;
+  --color-background-dark: #0a0a0a;
+  --color-surface-dark: #1a1812;
+  --font-display: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background-dark text-slate-100 font-display selection:bg-primary/30;
+  }
+}
+
+.grain-overlay {
+  background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCx-oV2qHN7MLNZbOLASXR0reUkdQ5ft-GmVI59T_HJkJq_Jd5evTBrp58aOH-xlZxZpfVqtUmfKMf6_1EAFC9xkFgATHUaRA74lnqn-a0SFFwqxeEjl-trL7oiqQtcOecuIG27nTDEJIR9E9uGcKPVpQ3y6R1DA24YyHbyZ8AZYAGAH30IfCe-tQxfVeqTRGz7VHfOBBykwLMb_EFEafa8_zi4KOXWRPFFX_X7MZ7wZ-uQBPhCR0lrUjrqvJS4nX2n6jL-32m9kKIZ);
+  opacity: 0.05;
+  pointer-events: none;
+}
+
+.cinematic-gradient {
+  background: linear-gradient(180deg, rgba(10, 10, 10, 0.4) 0%, rgba(10, 10, 10, 0.95) 100%);
+}
